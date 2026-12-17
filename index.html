@@ -16,7 +16,8 @@
   :root:not([data-theme="light"]){--bg:#1d1f1a; --surface:#272a23; --text:#ece8df; --muted:#b0b3a4; --sage:#a3b085; --sage-soft:#5d6648; --sage-text:#1a1d14; --line:#3d4136; --blob:#3a4130;}
 }
 :root[data-theme="dark"]{--bg:#1d1f1a; --surface:#272a23; --text:#ece8df; --muted:#b0b3a4; --sage:#a3b085; --sage-soft:#5d6648; --sage-text:#1a1d14; --line:#3d4136; --blob:#3a4130;}
-html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;overflow-x:hidden;position:relative}
 .blob{position:absolute;border-radius:50%;background:var(--blob);z-index:0;pointer-events:none}
